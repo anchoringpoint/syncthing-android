@@ -1,5 +1,13 @@
 # Syncthing-Fork - A Syncthing Wrapper for Android
 
+> **AI-friendly edition.** AI-assisted and autonomous contributions from Codex, Claude Code,
+> Cursor, and other tools are welcome. See the [contribution guidelines](CONTRIBUTING.md).
+
+This edition adds an optional minimum battery level under **Settings → Run conditions**.
+It uses the Android package `com.github.catfriend1.syncthingandroid`. Install the APK from
+[Releases](https://github.com/anchoringpoint/syncthing-android/releases) for updates signed with
+this fork's release key. The current upstream APK uses a separate package and signing key.
+
 [![License: MPLv2](https://img.shields.io/badge/License-MPLv2-blue.svg)](https://opensource.org/licenses/MPL-2.0)
 <a href="https://github.com/researchxxl/syncthing-android/releases/latest" alt="GitHub release"><img src="https://img.shields.io/github/v/release/researchxxl/syncthing-android" /></a>
 <a href="https://tooomm.github.io/github-release-stats/?username=researchxxl&repository=syncthing-android" alt="GitHub Stats"><img src="https://img.shields.io/github/downloads/researchxxl/syncthing-android/total.svg" /></a>
